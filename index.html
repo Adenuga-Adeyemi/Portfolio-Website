@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adenuga Adeyemi — Portfolio</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#repos">Skip to repos</a>
+  <main class="container">
+    <header class="hero">
+      <img id="avatar" class="avatar" src="" alt="Adenuga Adeyemi avatar" loading="lazy">
+      <div class="intro">
+        <h1 id="name">Adenuga Adeyemi</h1>
+        <p id="bio">Loading bio…</p>
+        <div class="links">
+          <a id="github-link" class="btn" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <a id="contact" class="btn secondary" href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="stats" id="stats">
+      <!-- populated by JS -->
+    </section>
+
+    <section class="repos" id="repos" aria-labelledby="repos-heading">
+      <div class="repos-head">
+        <h2 id="repos-heading">Repositories</h2>
+        <div class="repo-controls" role="region" aria-label="Repository controls">
+          <input id="search" type="search" placeholder="Search repositories" aria-label="Search repositories">
+          <select id="language-filter" aria-label="Filter by language">
+            <option value="">All languages</option>
+          </select>
+          <select id="sort" aria-label="Sort repositories">
+            <option value="stars">Most stars</option>
+            <option value="updated">Recently updated</option>
+            <option value="name">Name</option>
+          </select>
+        </div>
+      </div>
+      <div id="repo-list" class="repo-grid">Loading repositories…</div>
+    </section>
+
+    <footer id="contact" class="footer">
+      <p>Built with ❤️ — <a id="footer-github" href="#" target="_blank" rel="noopener">github.com/Adenuga-Adeyemi</a></p>
+    </footer>
+  </main>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
